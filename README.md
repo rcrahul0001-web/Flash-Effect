@@ -1,4 +1,6 @@
-<p align="center"><img src="assets/banner.png" alt="Silhouette Flash"></p>
+<img width="1672" height="941" alt="Flash Effect_ Silhouette Transition Tutorial" src="https://github.com/user-attachments/assets/103706f8-d6d5-4064-bb3f-a648144beed7" />
+
+<p align="center"><img src="assets/banner.p" alt="Silhouette Flash"></p>
 
 # Silhouette Flash
 
